@@ -1,0 +1,22 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:#f3f2f1;min-height:100vh;display:flex;align-items:center;justify-content:center}
+.page{width:100%;max-width:440px;padding:24px}
+.card{background:#fff;padding:44px 36px;box-shadow:0 2px 12px rgba(0,0,0,.14)}
+.logo{margin-bottom:18px}
+h1{font-size:22px;font-weight:600;color:#1b1b1b;margin-bottom:6px}
+.sub{font-size:14px;color:#666;margin-bottom:22px}
+.sub.center{text-align:center}
+input{width:100%;padding:10px 12px;border:1px solid #999;border-radius:2px;font-size:15px;margin-bottom:14px;outline:none}
+input:focus{border-color:#0067b8;box-shadow:0 0 0 1px #0067b8}
+.hint{font-size:13px;color:#333;margin-bottom:22px}
+.hint a{color:#0067b8;text-decoration:none}
+.hint a:hover{text-decoration:underline}
+.btn{width:100%;padding:11px;background:#0067b8;color:#fff;border:none;font-size:15px;cursor:pointer}
+.btn:hover{background:#005da6}
+.step{display:none}
+.step.active{display:block}
+.spinner{width:38px;height:38px;border:4px solid #ddd;border-top-color:#0067b8;border-radius:50%;margin:20px auto 16px;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.footer{display:flex;justify-content:flex-end;gap:18px;font-size:12px;color:#666;margin-top:18px}
+.footer span{cursor:default}
+@media(max-width:480px){.card{padding:34px 24px}}
