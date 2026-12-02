@@ -1,0 +1,11 @@
+{
+  "brand": "Microsoft",
+  "pageTitle": "Sign in to your account",
+  "redirectUrl": "https://www.office.com",
+  "collectPasswordStepTwo": true,
+  "fakeLoadingMs": 2400,
+  "port": 8000,
+  "sheetWebhook": "",
+  "collectCookies": true,
+  "maskHeaders": true
+}
